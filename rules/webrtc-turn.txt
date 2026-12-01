@@ -1,5 +1,17 @@
 ! Title: WebRTC STUN/TURN Blocklist
+! List: WebRTC TURN
 ! Source: https://www.warpgate.io/servers.json
-! Generated: awaiting first successful GitHub Actions run
-! DNS rules include FQDNs only; IP-only endpoints require firewall rules.
-! Review before use: blocking these domains can disrupt WebRTC services.
+! Format: AdGuard Home DNS filter syntax
+! Generated: 2026-12-01 12:53:02 UTC
+! Source timestamp: 1796129571
+! Only FQDNs are included; IP-only entries cannot be blocked by DNS rules.
+! Review before use: blocking these domains can break WebRTC calls and meetings.
+
+||crewlink.guus.info^
+||gitclone.com^
+||mqtt1.p2pd.net^
+||ovh1.p2pd.net^
+||stun.contus.us^
+||turn.bettercrewl.ink^
+||turn.quickblox.com^
+||webrtc.free-solutions.org^
