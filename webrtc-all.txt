@@ -1,5 +1,0 @@
-! Title: WebRTC STUN/TURN Blocklist
-! Source: https://www.warpgate.io/servers.json
-! Generated: awaiting first successful GitHub Actions run
-! DNS rules include FQDNs only; IP-only endpoints require firewall rules.
-! Review before use: blocking these domains can disrupt WebRTC services.
