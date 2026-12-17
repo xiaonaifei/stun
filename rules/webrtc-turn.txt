@@ -2,8 +2,8 @@
 ! List: WebRTC TURN
 ! Source: https://www.warpgate.io/servers.json
 ! Format: AdGuard Home DNS filter syntax
-! Generated: 2026-12-16 13:07:59 UTC
-! Source timestamp: 1797426435
+! Generated: 2026-12-17 07:59:41 UTC
+! Source timestamp: 1797494357
 ! Only FQDNs are included; IP-only entries cannot be blocked by DNS rules.
 ! Review before use: blocking these domains can break WebRTC calls and meetings.
 
