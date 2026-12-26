@@ -2,8 +2,8 @@
 ! List: WebRTC STUN
 ! Source: https://www.warpgate.io/servers.json
 ! Format: AdGuard Home DNS filter syntax
-! Generated: 2026-12-25 08:31:38 UTC
-! Source timestamp: 1798187473
+! Generated: 2026-12-26 08:06:11 UTC
+! Source timestamp: 1798272322
 ! Only FQDNs are included; IP-only entries cannot be blocked by DNS rules.
 ! Review before use: blocking these domains can break WebRTC calls and meetings.
 
@@ -38,7 +38,6 @@
 ||stun.antisip.com^
 ||stun.atagverwarming.nl^
 ||stun.autosystem.com^
-||stun.avoxi.com^
 ||stun.axeos.nl^
 ||stun.axialys.net^
 ||stun.babelforce.com^
@@ -61,7 +60,6 @@
 ||stun.commpeak.com^
 ||stun.comrex.com^
 ||stun.cope.es^
-||stun.counterpath.net^
 ||stun.crimeastar.net^
 ||stun.ctafauni.it^
 ||stun.cunicu.li^
@@ -271,6 +269,7 @@
 ||stun.voipxs.nl^
 ||stun.voipzoom.com^
 ||stun.vomessen.de^
+||stun.voys.nl^
 ||stun.vozelia.com^
 ||stun.voztele.com^
 ||stun.voztovoice.org^

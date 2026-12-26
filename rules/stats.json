@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25 08:31:38 UTC",
+  "generated_at": "2026-12-26 08:06:11 UTC",
   "source": "https://www.warpgate.io/servers.json",
-  "source_timestamp": 1798187473,
+  "source_timestamp": 1798272322,
   "stun_record_groups_seen": 721,
   "turn_record_groups_seen": 7,
-  "stun_domains": 290,
+  "stun_domains": 289,
   "turn_domains": 8,
-  "all_unique_domains": 291,
+  "all_unique_domains": 290,
   "ip_only_records_are_not_included": true
 }
